@@ -335,136 +335,78 @@
                                 Get a Quote
                             </h3>
 
+<form action="contact" method="post">
 
-                            <form>
+    <!-- CUSTOMER NAME -->
+    <div class="mb-3">
+        <label class="form-label">Customer Name</label>
+        <input type="text"
+               name="name"
+               class="form-control"
+               placeholder="Enter your name"
+               required>
+    </div>
 
+    <!-- EMAIL -->
+    <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email"
+               name="email"
+               class="form-control"
+               placeholder="Enter your email"
+               required>
+    </div>
 
-                                <!-- NAME -->
+    <!-- MOBILE -->
+    <div class="mb-3">
+        <label class="form-label">Mobile Number</label>
+        <input type="tel"
+               name="phone"
+               class="form-control"
+               placeholder="Enter mobile number"
+               required>
+    </div>
 
-                                <div class="mb-3">
+    <!-- EVENT -->
+    <div class="mb-3">
+        <label class="form-label">Select Event</label>
 
-                                    <label class="form-label">
-                                        Customer Name
-                                    </label>
+        <select name="eventType" class="form-select" required>
+            <option value="">Choose Event</option>
+            <option>Anniversary</option>
+            <option>Birthday</option>
+            <option>Wedding</option>
+            <option>Engagement</option>
+            <option>Pooja</option>
+            <option>Baby Shower</option>
+            <option>Reception</option>
+            <option>Corporate Event</option>
+        </select>
+    </div>
 
-                                    <input type="text"
-                                        class="form-control"
-                                        placeholder="Enter your name"
-                                        required>
+    <!-- DATE -->
+    <div class="mb-3">
+        <label class="form-label">Event Date</label>
+        <input type="date"
+               name="eventDate"
+               class="form-control"
+               required>
+    </div>
 
-                                </div>
+    <!-- REQUIREMENTS -->
+    <div class="mb-3">
+        <label class="form-label">Requirements</label>
+        <textarea name="message"
+                  class="form-control"
+                  rows="4"
+                  placeholder="Tell us about your event"></textarea>
+    </div>
 
+    <button type="submit" class="btn btn-danger w-100">
+        Submit
+    </button>
 
-                                <!-- MOBILE -->
-
-                                <div class="mb-3">
-
-                                    <label class="form-label">
-                                        Mobile Number
-                                    </label>
-
-                                    <input type="tel"
-                                        class="form-control"
-                                        placeholder="Enter mobile number"
-                                        required>
-
-                                </div>
-
-
-                                <!-- EVENT -->
-
-                                <div class="mb-3">
-
-                                    <label class="form-label">
-                                        Select Event
-                                    </label>
-
-                                    <select class="form-select"
-                                        required>
-
-                                        <option value="">
-                                            Choose Event
-                                        </option>
-
-                                        <option>
-                                            Anniversary
-                                        </option>
-
-                                        <option>
-                                            Birthday
-                                        </option>
-
-                                        <option>
-                                            Wedding
-                                        </option>
-
-                                        <option>
-                                            Engagement
-                                        </option>
-
-                                        <option>
-                                            Pooja
-                                        </option>
-
-                                        <option>
-                                            Baby Shower
-                                        </option>
-
-                                        <option>
-                                            Reception
-                                        </option>
-
-                                        <option>
-                                            Corporate Event
-                                        </option>
-
-                                    </select>
-
-                                </div>
-
-
-                                <!-- DATE -->
-
-                                <div class="mb-3">
-
-                                    <label class="form-label">
-                                        Event Date
-                                    </label>
-
-                                    <input type="date"
-                                        class="form-control"
-                                        required>
-
-                                </div>
-
-
-                                <!-- REQUIREMENTS -->
-
-                                <div class="mb-3">
-
-                                    <label class="form-label">
-                                        Requirements
-                                    </label>
-
-                                    <textarea
-                                        class="form-control"
-                                        rows="4"
-                                        placeholder="Tell us about your event">
-                                    </textarea>
-
-                                </div>
-
-
-                                <!-- SUBMIT -->
-
-                                <button type="submit"
-                                    class="btn btn-danger w-100">
-
-                                    Submit
-
-                                </button>
-
-                            </form>
+</form>
 
                         </div>
 
@@ -609,7 +551,7 @@
                                         </td>
 
                                         <td>
-                                            9876573754
+                                            9876573758
                                         </td>
 
                                      </tr>
@@ -628,7 +570,7 @@
                                         </td>
 
                                         <td>
-                                            9976789076
+                                            9976789077
                                         </td>
 
                                      </tr>
