@@ -27,6 +27,6 @@ searchForm.addEventListener("submit", function (event) {
         alert("Floral Decoration available 🌸");
     }
     else {
-        alert("Decoration not found.");
+        alert("Decoration not found .");
     }
 });
